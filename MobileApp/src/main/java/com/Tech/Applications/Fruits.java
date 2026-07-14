@@ -226,7 +226,10 @@ public class TestingIntegers{
 
     return name;
   }
+ public void greet(){
 
+  System.out.println("Hello junit5.");
+ }
   
 }
 }
