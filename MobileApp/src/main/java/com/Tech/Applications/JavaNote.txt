@@ -11,3 +11,5 @@ Couples of junit testing methods & annotations(Test, Nested, parameterized, valu
 Junit methods: assertEquals, assertNotEqauls, assertTrue,false, null, notnull, assertArrayEquals, assertthrows, assertTimeout, supplier & executable interface.
 
 Basic lifecycle of java class & junit class.
+
+I love Java.
