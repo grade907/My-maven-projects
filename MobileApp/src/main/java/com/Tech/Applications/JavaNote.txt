@@ -1,0 +1,13 @@
+Learning about java unit test frameworks called junit.
+
+Understanding diffrence btw testing and unit testing.
+
+Understanding the diffrences btw code driving development & test driving development.
+
+learning schma of junit 5 (platform, jupiter, vintage, enterprise, ide).
+
+Couples of junit testing methods & annotations(Test, Nested, parameterized, valuesource, displayName, before & after each, before and after all).
+
+Junit methods: assertEquals, assertNotEqauls, assertTrue,false, null, notnull, assertArrayEquals, assertthrows, assertTimeout, supplier & executable interface.
+
+Basic lifecycle of java class & junit class.
