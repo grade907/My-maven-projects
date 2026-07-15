@@ -5,5 +5,11 @@ public class Greet {
 
     System.out.println("Hello world, from Java.");
  }
+
+ public int addNum(){
+
+  return 0;
+    
+ }
     
 }
