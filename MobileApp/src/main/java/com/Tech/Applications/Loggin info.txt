@@ -1,9 +1,0 @@
-# My users db credentials
-
-userdftpassword=889765
-
-apiKey=red342klngde
-
-dbconnectionpasscode=userlog9087
-
-userpin=9090
